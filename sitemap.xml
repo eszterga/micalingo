@@ -225,17 +225,137 @@
     <loc>https://micalingo.com/learn</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn" />
     <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn?lang=de" />
     <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn?lang=hu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn" />
   </url>
   <url>
+    <loc>https://micalingo.com/learn/der-die-das</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/der-die-das" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/der-die-das?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/der-die-das?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/der-die-das" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-cases</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-cases" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-cases?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-cases?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-cases" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-tenses</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-tenses" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-tenses?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-tenses?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-tenses" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-verbs</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-verbs" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-verbs?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-verbs?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-verbs" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/modal-verbs</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/modal-verbs" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/modal-verbs?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/modal-verbs?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/modal-verbs" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/adjective-endings</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/adjective-endings" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/adjective-endings?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/adjective-endings?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/adjective-endings" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-prepositions</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-prepositions" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-prepositions?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-prepositions?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-prepositions" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-word-order</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-word-order" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-word-order?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-word-order?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-word-order" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/noun-plurals</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/noun-plurals" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/noun-plurals?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/noun-plurals?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/noun-plurals" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-vocabulary</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-vocabulary" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-vocabulary?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-vocabulary?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-vocabulary" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-phrases</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-phrases" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-phrases?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-phrases?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-phrases" />
+  </url>
+  <url>
+    <loc>https://micalingo.com/learn/german-hungarian-lookalikes</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/german-hungarian-lookalikes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/german-hungarian-lookalikes?lang=de" />
+    <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/german-hungarian-lookalikes?lang=hu" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://micalingo.com/learn/german-hungarian-lookalikes" />
+  </url>
+  <url>
     <loc>https://micalingo.com/learn/public-and-private</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://micalingo.com/learn/public-and-private" />
     <xhtml:link rel="alternate" hreflang="de" href="https://micalingo.com/learn/public-and-private?lang=de" />
     <xhtml:link rel="alternate" hreflang="hu" href="https://micalingo.com/learn/public-and-private?lang=hu" />
