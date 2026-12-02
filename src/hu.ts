@@ -582,7 +582,7 @@ _items_save: "Nincsenek érvényes szavak a mentéshez, vagy nem vagy bejelentke
   adjectives_sentences_quiz: 'Melléknevek (Lückentext)',
   adjectives_sentences_quiz_subtitle: 'Gyakorold a német mellékneveket mondatokban.',
   adjectives_sentences_quiz_label: 'Melléknevek (Lückentext) Kvíz:',
-  format_adjectives_sentences: 'A oszlop = Mondat, amelyben a melléknevet kihagyod, .... jellel, B oszlop = A melléknév helyes alakja, C oszlop = Megjegyzés / jegyzet.',
+  format_adjectives_sentences: 'A oszlop = Német mondat, amelyben a melléknevet kihagyod, .... jellel, B oszlop = A melléknév helyes alakja, C oszlop = Megjegyzés / jegyzet.',
   adjectives_sentences_template: 'Melléknevek (Lückentext) sablon',
   template_question_header: 'Kérdés',
   template_correct_answer_header: 'Helyes válasz',

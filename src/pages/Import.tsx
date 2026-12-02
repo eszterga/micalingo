@@ -1371,7 +1371,7 @@ export default function Import() {
           <li><strong>{t('articles_quiz_label') || 'Articles Quiz:'}</strong> {t('format_articles')}</li>
           <li><strong>{t('verbs_quiz_format_title') || 'Verbs Quiz:'}</strong> {t('verbs_quiz_format_desc') || 'Column A = German (Verb), Column B = Hungarian (Meaning), Column C = Past forms or examples.'}</li>
           <li><strong>{t('adjectives_quiz_label') || 'Adjectives Quiz:'}</strong> {t('format_adjectives') || 'Column A = German (Adjective), Column B = Hungarian (Meaning), Column C = Levels (e.g., besser, am besten) or example sentence.'}</li>
-          <li><strong>{t('adjectives_sentences_quiz_label') || 'Adjectives (Sentences) Quiz:'}</strong> {t('format_adjectives_sentences') || 'Column A = Sentence where you leave out the adjective, with ...., Column B = Correct form of the adjective, Column C = Comment / notes.'}</li>
+          <li><strong>{t('adjectives_sentences_quiz_label') || 'Adjectives (Sentences) Quiz:'}</strong> {t('format_adjectives_sentences') || 'Column A = German sentence where you leave out the adjective, with ...., Column B = Correct form of the adjective, Column C = Comment / notes.'}</li>
           <li><strong>{t('prepositions_quiz_format_title') || 'Prepositions Quiz:'}</strong> {t('prepositions_quiz_format_desc') || 'Column A = German verb + Hungarian meaning, Column B = Preposition + case, Column C = Example sentence.'}</li>
         </ul>
         <p className="text-xs text-blue-700/80 mt-3 leading-relaxed">{t('format_guide_hint')}</p>

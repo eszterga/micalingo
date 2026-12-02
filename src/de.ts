@@ -583,7 +583,7 @@ export const de = {
   adjectives_sentences_quiz: 'Adjektive (Lückentext)',
   adjectives_sentences_quiz_subtitle: 'Übe deutsche Adjektive in Sätzen.',
   adjectives_sentences_quiz_label: 'Adjektive (Lückentext) Quiz:',
-  format_adjectives_sentences: 'Spalte A = Satz, in dem du das Adjektiv auslässt, mit ...., Spalte B = Korrekte Form des Adjektivs, Spalte C = Kommentar / Notizen.',
+  format_adjectives_sentences: 'Spalte A = Deutscher Satz, in dem du das Adjektiv auslässt, mit ...., Spalte B = Korrekte Form des Adjektivs, Spalte C = Kommentar / Notizen.',
   adjectives_sentences_template: 'Vorlage für Adjektive (Lückentext)',
   template_question_header: 'Frage',
   template_correct_answer_header: 'Richtige Antwort',

@@ -584,7 +584,7 @@ export const en = {
   adjectives_sentences_quiz: 'Adjectives (Lückentext)',
   adjectives_sentences_quiz_subtitle: 'Practice German adjectives in sentences.',
   adjectives_sentences_quiz_label: 'Adjectives (Lückentext) Quiz:',
-  format_adjectives_sentences: 'Column A = Sentence where you leave out the adjective, with ...., Column B = Correct form of the adjective, Column C = Comment / notes.',
+  format_adjectives_sentences: 'Column A = German sentence where you leave out the adjective, with ...., Column B = Correct form of the adjective, Column C = Comment / notes.',
   adjectives_sentences_template: 'Adjectives (Lückentext) Template',
   template_question_header: 'Question',
   template_correct_answer_header: 'Correct Answer',
