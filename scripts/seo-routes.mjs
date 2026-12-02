@@ -18,9 +18,6 @@ export const LEGACY_CANONICAL = {
   ...Object.fromEntries(QUIZ_TOPICS.map((topic) => [`/practice/${topic}`, `/quizzes/${topic}`])),
   '/learn/german-exam-prep': '/learn/public-and-private',
   '/learn/weekly-german-practice': '/learn',
-  '/learn/der-die-das': '/quizzes/articles',
-  '/learn/german-cases': '/grammar/cases',
-  '/learn/german-verbs': '/quizzes/verbs',
 };
 
 /**
@@ -37,6 +34,22 @@ export const DIRECTORY_CANONICAL = {
   '/learning-materials/listening/audiobooks': '/learning-materials/listening',
 };
 
+const LEARN_SLUGS = [
+  'der-die-das',
+  'german-cases',
+  'german-tenses',
+  'german-verbs',
+  'modal-verbs',
+  'adjective-endings',
+  'german-prepositions',
+  'german-word-order',
+  'noun-plurals',
+  'german-vocabulary',
+  'german-phrases',
+  'german-hungarian-lookalikes',
+  'public-and-private',
+];
+
 export const INDEXABLE_ROUTES = [
   '/',
   '/quizzes',
@@ -51,7 +64,7 @@ export const INDEXABLE_ROUTES = [
   '/learning-materials/reading/idioms',
   '/learning-materials/listening',
   '/learn',
-  '/learn/public-and-private',
+  ...LEARN_SLUGS.map((slug) => `/learn/${slug}`),
   '/about',
   '/privacy',
   '/terms',
@@ -94,8 +107,8 @@ export const SITEMAP_ENTRIES = [
   { path: '/learning-materials/reading/false-friends', changefreq: 'monthly', priority: '0.65' },
   { path: '/learning-materials/reading/idioms', changefreq: 'monthly', priority: '0.65' },
   { path: '/learning-materials/listening', changefreq: 'weekly', priority: '0.7' },
-  { path: '/learn', changefreq: 'weekly', priority: '0.6' },
-  { path: '/learn/public-and-private', changefreq: 'monthly', priority: '0.6' },
+  { path: '/learn', changefreq: 'weekly', priority: '0.85' },
+  ...LEARN_SLUGS.map((slug) => ({ path: `/learn/${slug}`, changefreq: 'monthly', priority: '0.8' })),
   { path: '/about', changefreq: 'monthly', priority: '0.5' },
   { path: '/privacy', changefreq: 'yearly', priority: '0.3' },
   { path: '/terms', changefreq: 'yearly', priority: '0.3' },
@@ -261,8 +274,9 @@ export const PAGE_META = {
     description: 'Improve German listening with music, podcasts, and audiobooks selected for language learners.',
   },
   '/learn': {
-    title: 'How MicaLingo works | MicaLingo',
-    description: 'The public quizzes are German–Hungarian. After Google sign-in you can upload your own list and generate quizzes.',
+    title: 'German lessons: articles, cases, verbs and word order | MicaLingo',
+    description:
+      'Original German lessons for Hungarian speakers: der/die/das, cases, tenses, separable verbs, adjective endings, prepositions, word order, plurals, and the quizzes that practise them.',
   },
   '/learn/public-and-private': {
     title: 'Public German–Hungarian library vs your own quizzes | MicaLingo',

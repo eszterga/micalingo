@@ -165,7 +165,11 @@ export default function Home() {
           <HomeAbout text={t('home_about')} supportLabel={t('support_micalingo')} />
           <HomeDisclaimer text={t('home_disclaimer')} />
         </article>
-        <ul className="mt-4 space-y-3">
+        <div className="mt-8 mb-4">
+          <h2 className="text-2xl md:text-3xl font-extrabold text-blue-950 mb-2">{t('home_how_heading')}</h2>
+          <p className="text-gray-700 font-medium leading-relaxed">{t('home_guides_intro')}</p>
+        </div>
+        <ul className="space-y-3">
           {LEARN_GUIDES.map((guide) => (
             <li key={guide.slug}>
               <AppLink

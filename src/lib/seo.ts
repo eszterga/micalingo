@@ -260,19 +260,19 @@ const ROUTES: Record<string, Localized> = {
   },
   '/learn': {
     en: {
-      title: 'How MicaLingo works | MicaLingo',
-      description: 'The public quizzes are German–Hungarian. After Google sign-in you can upload your own list and generate quizzes, including topics that are not a language.',
-      keywords: 'MicaLingo, public library, private quizzes, learn German',
+      title: 'German lessons: articles, cases, verbs and word order | MicaLingo',
+      description: 'Original German lessons for Hungarian speakers: der/die/das, cases, tenses, separable verbs, adjective endings, prepositions, word order, plurals, and the quizzes that practise them.',
+      keywords: 'German lessons, German grammar, der die das, German cases, learn German, MicaLingo',
     },
     de: {
-      title: 'So funktioniert MicaLingo | MicaLingo',
-      description: 'Die öffentlichen Quizze sind Deutsch–Ungarisch. Nach der Google-Anmeldung lädst du eine eigene Liste hoch und erzeugst Quizze, auch zu Themen, die keine Sprache sind.',
-      keywords: 'MicaLingo, öffentliche Bibliothek, eigene Quizze, Deutsch lernen',
+      title: 'Deutschlektionen: Artikel, Fälle, Verben, Wortstellung | MicaLingo',
+      description: 'Eigene Deutschlektionen für Ungarischsprachige: der/die/das, Fälle, Zeiten, trennbare Verben, Adjektivendungen, Präpositionen, Wortstellung, Plural und die passenden Quizze.',
+      keywords: 'Deutschlektionen, deutsche Grammatik, der die das, Fälle, Deutsch lernen, MicaLingo',
     },
     hu: {
-      title: 'Útmutató | MicaLingo',
-      description: 'Gyakorolj az előre elkészített német-magyar kvízekkel, vagy belépés és egy excel táblányi tudásanyag feltöltése után generálj személyreszabott kvízeket.',
-      keywords: 'MicaLingo, nyilvános könyvtár, saját kvíz, német tanulás',
+      title: 'Német leckék: névelők, esetek, igék, szórend | MicaLingo',
+      description: 'Saját német leckék magyaroknak: der/die/das, esetek, igeidők, elváló igék, melléknévvégződések, prepozíciók, szórend, többes szám, és a hozzájuk tartozó kvízek.',
+      keywords: 'német leckék, német nyelvtan, der die das, német esetek, német tanulás, MicaLingo',
     },
   },
   '/privacy': {
@@ -671,23 +671,6 @@ export function resolveSeo(pathname: string, lang: SeoLang): ResolvedSeo {
         pageType: 'page',
       };
     }
-    const legacyLearn: Record<string, string> = {
-      'der-die-das': '/quizzes/articles',
-      'german-cases': '/grammar/cases',
-      'german-verbs': '/quizzes/verbs',
-    };
-    if (legacyLearn[topic]) {
-      const target = legacyLearn[topic];
-      const topicKey = target.startsWith('/quizzes/') ? target.slice('/quizzes/'.length) : '';
-      const grammarKey = target.startsWith('/grammar/') ? target.slice('/grammar/'.length) : '';
-      const copy = (topicKey && QUIZ_TOPICS[topicKey]) || (grammarKey && GRAMMAR_CATS[grammarKey]) || ROUTES['/learn'];
-      return {
-        ...pick(copy, lang),
-        canonicalPath: target,
-        noindex: false,
-        pageType: 'page',
-      };
-    }
     const guide = getLearnGuide(topic);
     if (guide) {
       return {
@@ -1018,6 +1001,18 @@ export const SITEMAP_PATHS = [
   '/learning-materials/reading/idioms',
   '/learning-materials/listening',
   '/learn',
+  '/learn/der-die-das',
+  '/learn/german-cases',
+  '/learn/german-tenses',
+  '/learn/german-verbs',
+  '/learn/modal-verbs',
+  '/learn/adjective-endings',
+  '/learn/german-prepositions',
+  '/learn/german-word-order',
+  '/learn/noun-plurals',
+  '/learn/german-vocabulary',
+  '/learn/german-phrases',
+  '/learn/german-hungarian-lookalikes',
   '/learn/public-and-private',
   '/about',
   '/privacy',

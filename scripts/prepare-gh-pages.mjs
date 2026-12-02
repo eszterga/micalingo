@@ -11,7 +11,7 @@ import {
   routeCanonicalPath,
   routeNoindex,
 } from './seo-routes.mjs';
-import { STATIC_CONTENT_STYLE, staticBodyForRoute } from './static-body.mjs';
+import { STATIC_CONTENT_STYLE, guideMetaForRoute, staticBodyForRoute } from './static-body.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '..', 'dist');
@@ -28,7 +28,7 @@ function applyPageMeta(html, route, options = {}) {
   const canonicalPath = options.canonicalPath || routeCanonicalPath(route);
   const canonical = absoluteUrl(canonicalPath);
   const noindex = options.noindex === true || routeNoindex(route);
-  const meta = options.meta || PAGE_META[canonicalPath] || PAGE_META[route] || PAGE_META['/'];
+  const meta = options.meta || guideMetaForRoute(canonicalPath) || PAGE_META[canonicalPath] || PAGE_META[route] || PAGE_META['/'];
   const robots = noindex ? 'noindex, follow' : 'index, follow';
   const hreflang = noindex
     ? ''

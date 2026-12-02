@@ -5,6 +5,7 @@ import { useI18n } from "../I18nContext";
 import { useAuth } from "../AuthContext";
 import { useCloudVocabulary, addCloudWord, updateCloudWord, deleteCloudWordPurgingSoftDeleted, purgeVocabDuplicatesKeeping } from "../lib/firestore";
 import { publicFalseFriends } from "../lib/public-data";
+import StudyGuide from "../components/StudyGuide";
 
 const BackgroundBlobs = () => (
   <>
@@ -119,6 +120,8 @@ export default function FalseFriends() {
             <p className="text-lg text-blue-900/70 font-medium mt-1">{t('false_friends_desc')}</p>
           </div>
         </div>
+
+        <StudyGuide slug="german-hungarian-lookalikes" />
 
         {isAdmin && adminMode && (
           <div className="flex justify-end pt-2">

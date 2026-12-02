@@ -19,6 +19,8 @@ import {
   type SelectionBookmark,
 } from '../lib/richTextSelection';
 import { localizedGrammarItemTitle } from '../lib/localizedLabel';
+import { GRAMMAR_LESSON } from '../lib/guidePlacement';
+import StudyGuide from '../components/StudyGuide';
 import { applyBulletList, restoreEditorSelection } from '../lib/editorFormat';
 
 const BackgroundBlobs = () => (
@@ -570,6 +572,8 @@ export default function GrammarCategory() {
             </p>
           </div>
         </div>
+
+        <StudyGuide slug={categoryId ? GRAMMAR_LESSON[categoryId] : undefined} />
 
         {user && (
           <div className="flex justify-end">

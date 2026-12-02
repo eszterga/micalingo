@@ -11,9 +11,13 @@ import { PAGE_META, routeCanonicalPath } from './seo-routes.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 
+const guidesDir = path.join(root, 'src/lib/guides');
 const learnSource = [
   fs.readFileSync(path.join(root, 'src/lib/publicPrivateGuide.ts'), 'utf8'),
-  fs.readFileSync(path.join(root, 'src/lib/learnContent.ts'), 'utf8'),
+  ...fs.readdirSync(guidesDir)
+    .filter((name) => name.endsWith('.ts'))
+    .sort()
+    .map((name) => fs.readFileSync(path.join(guidesDir, name), 'utf8')),
 ].join('\n');
 const enSource = fs.readFileSync(path.join(root, 'src/en.ts'), 'utf8');
 const dataSource = fs.readFileSync(path.join(root, 'src/lib/public-data.ts'), 'utf8');
@@ -203,14 +207,36 @@ const TOPIC_EXPORT = {
   'false-friends': 'publicFalseFriends',
 };
 
-const GRAMMAR_FACTS = {
-  cases: 'Public grammar articles filed under Cases (Nominativ, Akkusativ, Dativ, Genitiv).',
-  tenses: 'Public grammar articles filed under Tenses.',
-  articles: 'Public grammar articles filed under Articles and genders.',
-  adjectives: 'Public grammar articles filed under Adjectives.',
-  prepositions: 'Public grammar articles filed under Prepositions.',
-  'sentence-structure': 'Public grammar articles filed under Sentence structure.',
+const GRAMMAR_GUIDE = {
+  cases: 'german-cases',
+  tenses: 'german-tenses',
+  articles: 'der-die-das',
+  adjectives: 'adjective-endings',
+  prepositions: 'german-prepositions',
+  'sentence-structure': 'german-word-order',
 };
+
+const QUIZ_GUIDE = {
+  vocabulary: 'german-vocabulary',
+  articles: 'der-die-das',
+  phrases: 'german-phrases',
+  prepositions: 'german-prepositions',
+  adjectives: 'adjective-endings',
+  verbs: 'german-verbs',
+};
+
+function previewMarkdown(markdown, count = 8) {
+  return markdown.replace(/\r\n/g, '\n').split(/\n\n+/).slice(0, count).join('\n\n');
+}
+
+function lessonHtml(guide, { preview = false } = {}) {
+  if (!guide) return '';
+  const body = preview ? previewMarkdown(guide.body) : guide.body;
+  const more = preview
+    ? `<p><a href="/learn/${guide.slug}">Read the full lesson</a></p>`
+    : `<p><a href="/learn/${guide.slug}">This lesson on its own page</a></p>`;
+  return `<h2>${esc(guide.title)}</h2><p>${esc(guide.description)}</p>${markdownToHtml(body)}${more}`;
+}
 
 function esc(value) {
   return String(value)
@@ -323,12 +349,18 @@ function wordTable(words) {
 }
 
 function siteLinks() {
-  return `<ul>
+  return `<h2>German lessons</h2>
+<ul>${guides
+    .map(
+      (guide) =>
+        `<li><a href="/learn/${guide.slug}"><strong>${esc(guide.title)}</strong></a> — ${esc(guide.description)}</li>`
+    )
+    .join('')}</ul>
+<ul>
 <li><a href="/quizzes">Quizzes</a> — public German–Hungarian quizzes for vocabulary, articles, phrases, prepositions, adjectives, and verbs.</li>
-<li><a href="/grammar">Grammar</a> — public articles on cases, tenses, articles, adjectives, prepositions, and sentence structure.</li>
+<li><a href="/grammar">Grammar</a> — the same lessons, next to the public grammar notes.</li>
 <li><a href="/library">Library</a> — reading and listening materials, and vocabulary to read.</li>
-<li><a href="/learning-materials/reading/false-friends">Loanwords</a></li>
-<li><a href="/learn/public-and-private">Public library and your own quizzes</a></li>
+<li><a href="/learning-materials/reading/false-friends">Loanwords and false friends</a></li>
 <li><a href="/about">About and contact</a></li>
 </ul>`;
 }
@@ -383,9 +415,11 @@ export function staticBodyForRoute(route) {
     const about = extractQuoted(enSource, 'home_about').replaceAll('{support_link}', 'Support MicaLingo');
     const contact = extractQuoted(enSource, 'home_disclaimer').replaceAll('{email}', 'support.micalingo@gmail.com');
     const ready = extractQuoted(enSource, 'ready_to_learn');
+    const lessons = extractQuoted(enSource, 'home_guides_intro');
     return `<h1>${esc(extractQuoted(enSource, 'home_h1') || 'MicaLingo')}</h1>
 <p>${esc(ready)}</p>
 <p>${esc(about)}</p>
+<p>${esc(lessons)}</p>
 <p>${esc(contact)}</p>
 <h2>What is on this site</h2>
 ${siteLinks()}`;
@@ -402,20 +436,23 @@ ${siteLinks()}`;
     return `<h1>${esc(guide.title)}</h1><p>${esc(guide.description)}</p>${markdownToHtml(guide.body)}`;
   }
   if (pathName === '/grammar') {
-    const links = Object.entries(GRAMMAR_FACTS)
-      .map(([id, text]) => `<li><a href="/grammar/${id}">${esc(id.replace(/-/g, ' '))}</a> — ${esc(text)}</li>`)
+    const links = Object.entries(GRAMMAR_GUIDE)
+      .map(([id, slug]) => {
+        const guide = guidesBySlug[slug];
+        const label = guide ? guide.title : id;
+        return `<li><a href="/grammar/${id}">${esc(label)}</a></li>`;
+      })
       .join('');
     return `<h1>German grammar</h1>
 <p>${esc(PAGE_META['/grammar']?.description || '')}</p>
 <ul>${links}</ul>
-<p>Each category opens the articles stored in the public library.</p>`;
+<p>Each category is a full lesson. Further notes from the public library appear under it.</p>`;
   }
   if (pathName.startsWith('/grammar/')) {
     const id = pathName.slice('/grammar/'.length);
-    const fact = GRAMMAR_FACTS[id];
-    if (!fact) return '';
-    const meta = PAGE_META[pathName];
-    return `<h1>${esc(meta?.title || id)}</h1><p>${esc(fact)}</p><p><a href="/grammar">All grammar categories</a></p>`;
+    const guide = guidesBySlug[GRAMMAR_GUIDE[id]];
+    if (!guide) return '';
+    return `<h1>${esc(guide.title)}</h1><p>${esc(guide.description)}</p>${markdownToHtml(guide.body)}<p><a href="/grammar">All grammar categories</a> · <a href="/learn/${guide.slug}">This lesson on its own page</a></p>`;
   }
   if (pathName === '/quizzes') {
     return `<h1>German quizzes</h1>
@@ -434,11 +471,14 @@ ${siteLinks()}`;
     const topic = pathName.slice('/quizzes/'.length);
     const meta = PAGE_META[pathName];
     const words = TOPIC_EXPORT[topic] ? extractWords(TOPIC_EXPORT[topic]).slice(0, 25) : [];
+    const guide = guidesBySlug[QUIZ_GUIDE[topic]];
+    const lesson = guide ? lessonHtml(guide, { preview: true }) : '';
     const intro = words.length
-      ? `<h2>Examples in this library</h2><p>Examples from the public library.</p>`
+      ? `<h2>Examples in this library</h2><p>Twenty-five entries from the public German–Hungarian list for this topic.</p>`
       : '';
     return `<h1>${esc(meta?.title || topic)}</h1>
 <p>${esc(meta?.description || '')}</p>
+${lesson}
 ${intro}
 ${wordTable(words)}
 <p><a href="/quizzes">All quizzes</a></p>`;
@@ -455,8 +495,10 @@ ${wordTable(words)}
   }
   if (pathName === '/learning-materials/reading/false-friends') {
     const words = extractWords('publicFalseFriends');
+    const guide = guidesBySlug['german-hungarian-lookalikes'];
     return `<h1>${esc(extractQuoted(enSource, 'false_friends') || 'Loanwords')}</h1>
 <p>${esc(extractQuoted(enSource, 'false_friends_desc'))}</p>
+${guide ? `${markdownToHtml(guide.body)}<p><a href="/learn/${guide.slug}">This lesson on its own page</a></p>` : ''}
 ${wordTable(words)}
 <p><a href="/learning-materials/reading">Reading</a></p>`;
   }
@@ -474,6 +516,16 @@ function guideListFromGuides() {
         `<li><a href="/learn/${guide.slug}"><strong>${esc(guide.title)}</strong></a> — ${esc(guide.description)}</li>`
     )
     .join('')}</ul>`;
+}
+
+export function guideMetaForRoute(route) {
+  if (!route || !route.startsWith('/learn/')) return null;
+  const guide = guidesBySlug[route.slice('/learn/'.length)];
+  if (!guide) return null;
+  return {
+    title: `${guide.title} | MicaLingo`,
+    description: guide.description,
+  };
 }
 
 export const STATIC_CONTENT_STYLE = `<style>
