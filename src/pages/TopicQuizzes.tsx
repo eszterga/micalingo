@@ -127,11 +127,11 @@ export default function TopicQuizzes() {
       : topic === 'adjectives_sentences' ? t('adjectives_sentences_quiz') || "Adjectives (Sentences)"
       : topic === 'verbs' ? t('verbs_quiz') || "Verbs"
       : "";
-    if (activeTab === 'custom' && isPrivateQuizCard(topic)) {
+    if (user && activeTab === 'custom' && isPrivateQuizCard(topic)) {
       return privateCardTitle(quizLabels, topic, base, t('quiz_slot_title_placeholder', { n: privateSlotNumber(topic) }));
     }
     return base;
-  }, [topic, t, isAdmin, activeTab, quizLabels]);
+  }, [topic, t, isAdmin, activeTab, quizLabels, user]);
 
   const quizExamples = isPrivateQuizTopic(topic) ? [] : sourceData.slice(0, 25);
   const showExample = quizExamples.some((word) => (word.example || '').trim());
