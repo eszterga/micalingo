@@ -330,17 +330,17 @@ const ROUTES: Record<string, Localized> = {
 const QUIZ_TOPICS: Record<string, Localized> = {
   vocabulary: {
     en: {
-      title: 'German Vocabulary Quiz | Learn German Words | MicaLingo',
+      title: 'German Vocabulary (mixed) | Learn German Words | MicaLingo',
       description: 'Practice German vocabulary with interactive quizzes. Learn German words, translations, and example sentences for everyday use.',
       keywords: 'German vocabulary quiz, learn German words, German vocab practice, Wortschatz',
     },
     de: {
-      title: 'Wortschatz-Quiz: Deutsche Wörter lernen | MicaLingo',
+      title: 'Wortschatz (gemischt): Deutsche Wörter lernen | MicaLingo',
       description: 'Übe deutschen Wortschatz mit interaktiven Quizzen. Lerne Wörter, Übersetzungen und Beispielsätze für den Alltag.',
       keywords: 'Wortschatz Quiz, deutsche Wörter lernen, Vokabeln üben',
     },
     hu: {
-      title: 'Német szókincs kvíz | Német szavak tanulása | MicaLingo',
+      title: 'Német szókincs (vegyes) | Német szavak tanulása | MicaLingo',
       description: 'Gyakorold a német szókincset interaktív kvízekkel. Tanulj szavakat, fordításokat és példamondatokat a hétköznapokra.',
       keywords: 'német szókincs kvíz, német szavak, szókincs gyakorlás',
     },

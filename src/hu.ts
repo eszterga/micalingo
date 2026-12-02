@@ -60,7 +60,7 @@ export const hu = {
   verbs_quiz_subtitle: "Gyakorold az igéket, a ragozást és a múlt időket.",
   create_your_own_quizzes: "Saját kvízek",
   create_your_own_quizzes_subtitle_loggedin: "Gyakorolj a saját adatbázisoddal!",
-  vocabulary_quiz: "Szókincs",
+  vocabulary_quiz: "Szókincs (vegyes)",
   create_your_own_quizzes_subtitle_loggedout: "Jelentkezz be saját kvízek készítéséhez.",
   login_to_create_quizzes: "Bejelentkezés",
   question_of: "Kérdés: {current} / {total}",
@@ -291,7 +291,7 @@ _items_save: "Nincsenek érvényes szavak a mentéshez, vagy nem vagy bejelentke
   all_categories: "Minden kategória",
 
   // Dropdown Categories
-  dropdown_vocabulary: "Szókincs kvíz",
+  dropdown_vocabulary: "Szókincs kvíz (vegyes)",
   dropdown_reading: "Szókincs (olvasnivaló)",
   vocab_reading_subtitle: "Német szavak olvasáshoz és ismétléshez — külön a kvíz könyvtáraktól.",
   copy_to_quiz: "Hozzáadás kvízhez is...",

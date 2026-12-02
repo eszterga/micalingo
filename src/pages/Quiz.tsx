@@ -250,7 +250,7 @@ export default function Quiz() {
     };
   }, [quizState, currentQuestionIndex]);
 
-  const translatedTopic = topic === 'vocabulary' ? t('vocabulary')
+  const translatedTopic = topic === 'vocabulary' ? t('vocabulary_quiz')
     : topic === 'articles' ? t('articles_quiz')
     : topic === 'phrases' ? (t('phrases_sentences_quiz') || 'Phrases and sentences')
     : topic === 'prepositions' ? t('prepositions_quiz')

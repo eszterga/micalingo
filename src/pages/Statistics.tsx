@@ -182,7 +182,7 @@ export default function Statistics() {
     }
     
     let translatedTopic = topic;
-    if (topic === 'vocabulary') translatedTopic = t('vocabulary_short') || t('vocabulary') || 'Vocab';
+    if (topic === 'vocabulary') translatedTopic = t('vocabulary_quiz') || 'Vocabulary (mixed)';
     else if (topic === 'articles') translatedTopic = t('articles_quiz') || 'Articles';
     else if (topic === 'phrases') translatedTopic = t('phrases_sentences_quiz') || t('phrases_quiz') || 'Phrases';
     else if (topic === 'prepositions') translatedTopic = t('prepositions_quiz') || 'Prepositions';

@@ -60,7 +60,7 @@ export const de = {
   verbs_quiz_subtitle: "Übe Verben, Konjugation und Vergangenheitsformen.",
   create_your_own_quizzes: "Benutzerdefinierte Quizze",
   create_your_own_quizzes_subtitle_loggedin: "Übe mit deinen eigenen importierten Wörtern.",
-  vocabulary_quiz: "Wortschatz",
+  vocabulary_quiz: "Wortschatz (gemischt)",
   create_your_own_quizzes_subtitle_loggedout: "Melde dich an, um benutzerdefinierte Quizze zu erstellen.",
   login_to_create_quizzes: "Anmelden",
   question_of: "Frage: {current} / {total}",
@@ -290,7 +290,7 @@ export const de = {
   all_categories: "Alle Kategorien",
 
   // Dropdown Categories
-  dropdown_vocabulary: "Wortschatz-Quiz",
+  dropdown_vocabulary: "Wortschatz-Quiz (gemischt)",
   dropdown_reading: "Wortschatz (zum Lesen)",
   vocab_reading_subtitle: "Deutsche Wörter zum Lesen und Wiederholen — getrennt von den Quiz-Bibliotheken.",
   copy_to_quiz: "Auch zum Quiz hinzufügen...",

@@ -14,6 +14,8 @@ import {
   isPrivateQuizTopic,
 } from "../lib/quizPool";
 import { isPrivateQuizCard, privateCardTitle, privateSlotNumber, useQuizLabels } from "../lib/quizLabels";
+import { QUIZ_LESSON } from "../lib/guidePlacement";
+import StudyGuide from "../components/StudyGuide";
 const QUIZ_ACTION_BTN =
   'inline-flex h-7 min-w-[3.5rem] items-center justify-center rounded-md px-2.5 text-[11px] font-bold shadow-sm transition-colors whitespace-nowrap shrink-0';
 
@@ -117,7 +119,7 @@ export default function TopicQuizzes() {
   const pageTitle = useMemo(() => {
     if (!topic) return "";
     if (isPrivateQuizTopic(topic)) return isAdmin ? (t('telc_b2') || "Telc B2") : "";
-    const base = topic === 'vocabulary' ? t('vocabulary') || "Vocabulary"
+    const base = topic === 'vocabulary' ? t('vocabulary_quiz') || "Vocabulary (mixed)"
       : topic === 'phrases' ? t('phrases_sentences_quiz') || "Phrases and sentences quiz"
       : topic === 'articles' ? t('articles_quiz') || "Articles"
       : topic === 'prepositions' ? t('prepositions_quiz') || "Prepositions"
@@ -185,6 +187,8 @@ export default function TopicQuizzes() {
             <p className="text-sm sm:text-lg text-blue-900/70 font-medium mt-0.5 sm:mt-1">{t('select_level_to_start') || 'Select a quiz to start practicing.'}</p>
           </div>
         </div>
+
+        {!isPrivateTopic && <StudyGuide slug={topic ? QUIZ_LESSON[topic] : undefined} variant="preview" />}
 
       {!isPrivateTopic && (
       <div className="flex overflow-x-auto whitespace-nowrap border-b border-white/60">
