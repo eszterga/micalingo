@@ -3,30 +3,26 @@ export const germanPhrasesGuide = {
   published: '2026-12-02',
   minutes: 7,
   title: {
-    en: 'German phrases: learn the chunk, then swap one word',
-    de: 'Deutsche Wendungen: den Brocken lernen, dann ein Wort austauschen',
-    hu: 'Német kifejezések: tanuld meg a darabot, aztán cserélj ki egy szót',
+    en: 'German phrases: memorise the frame, then swap one word',
+    de: 'Deutsche Wendungen: den Baustein auswendig lernen, dann ein Wort austauschen',
+    hu: 'Német kifejezések: magold be, aztán cserélj ki egy szót',
   },
   description: {
-    en: 'A useful German sentence is a chunk with the verb already in the right place. This lesson shows polite and informal pairs, the chunks worth memorising whole, and how the phrase quiz is meant to be used.',
-    de: 'Ein brauchbarer deutscher Satz ist ein Brocken, in dem das Verb schon an der richtigen Stelle steht. Diese Lektion zeigt höfliche und informelle Paare, Brocken, die du ganz auswendig lernst, und wie das Phrasen-Quiz gedacht ist.',
-    hu: 'Egy használható német mondat olyan darab, amelyben az ige már a jó helyen van. A lecke udvarias és tegező párokat mutat, darabokat, amelyeket egészben érdemes megjegyezni, és azt, mire való a kifejezéskvíz.',
+    en: 'A ready-made German sentence is one where the verb is already in the right place, and you swap the rest depending on the situation.',
+    de: 'Ein fertiger deutscher Satz ist einer, in dem das Verb schon am richtigen Platz steht. Den Rest tauschst du je nach Situation aus.',
+    hu: 'Egy „panel” német mondat olyan, amelyben az ige már a jó helyen van és azt szabadon cserélgetheted helyzettől függően.',
   },
   body: {
-    en: `Translating a Hungarian sentence word by word produces German that a listener has to repair. *Én akarok egy kávét* does not become *Ich will einen Kaffee* by lining the words up; it becomes that sentence because you already own the chunk *Ich möchte einen Kaffee* and you know *möchte* is the polite-enough form. The [phrases quiz](/quizzes/phrases) is a stock of those chunks. This lesson is how to grow them instead of collecting translations.
+    en: `## du and Sie
 
-## Du and Sie are different sentences
-
-Store both, or store the one you will actually say, but do not mix them inside one chunk.
+Learn both. You never know when you will have to switch to the polite form.
 
 - Informal: *Wie geht's? Hast du Zeit? Kannst du mir helfen?*
 - Polite: *Wie geht es Ihnen? Haben Sie Zeit? Können Sie mir helfen?*
 
-*Sie* takes the same verb form as *sie* (they): *Haben Sie*, *Können Sie*. The capital letter is doing the politeness. In the quiz, if the Hungarian is clearly polite (*Ön*), the German *Sie* is part of the answer, not a decoration.
+*Sie* takes the same verb form as *sie* (they): *Haben Sie*, *Können Sie*. The capital letter does the politeness.
 
-## Chunks that already obey word order
-
-Take these as whole objects. The grammar is in [word order](/learn/german-word-order); you do not rebuild it every morning.
+## Example sentences you can lean on
 
 - *Ich hätte gern einen Kaffee.* (the conditional of haben, the ordinary way to order)
 - *Was kostet das?*
@@ -39,40 +35,23 @@ Take these as whole objects. The grammar is in [word order](/learn/german-word-o
 - *Ich bin damit einverstanden.*
 - *Das hängt davon ab.*
 
-Once a chunk is solid, swap one noun. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* The verb and the article pattern stay. That is new speech, not a new rule.
+Once an example is safely correct, just swap one noun. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* The verb and the article pattern stay.
 
-## What not to translate piece by piece
+## How to use the quiz
 
-A few everyday Hungarian lines do not match the German piece count.
+If you want quizzes like the ones in the public library, which you can open without signing in to Google, and you want them with your own vocabulary, sign in with your Google account first. Then you can import the questions, the correct answers and the example sentences from a large Excel sheet. If you are not sure what goes where, open [Import data](/import) and download the example spreadsheet. It shows which column is which. After you upload it, the quiz generator mixes the answers: three wrong ones and one right one.`,
+    de: `## du und Sie
 
-- *Hány óra?* is *Wie spät ist es?* or *Wie viel Uhr ist es?*, not a word for *óra*.
-- *Jó étvágyat* is *Guten Appetit.*
-- *Tessék* as “here you are” or “pardon” has to be chosen: *Bitte schön* when you hand something over, *Wie bitte?* when you did not hear.
-- *Szívesen* after thanks is *Gern geschehen* or *Bitte*. *Gern* alone answers “do you like to”, which is a different question.
+Lern beides. Du weißt nie, wann du auf die höfliche Form umschalten musst.
 
-## Using the quiz
+- Duzen: *Wie geht's? Hast du Zeit? Kannst du mir helfen?*
+- Siezen: *Wie geht es Ihnen? Haben Sie Zeit? Können Sie mir helfen?*
 
-Read the German aloud before you tap. The four choices test recognition; your voice tests whether the chunk is yours. If you only recognise it, say it twice after the answer.
+*Sie* bekommt dieselbe Verbform wie *sie* (sie, mehrere): *Haben Sie*, *Können Sie*. Der Großbuchstabe macht die Höflichkeit.
 
-When you miss one, copy the full line, not the single word that differed. *Können Sie das bitte wiederholen?* falls apart if you only remember *wiederholen*.
+## Beispielsätze als Stütze
 
-You can keep a private list of chunks from your own life — the bakery you actually use, the sentence you need at work — by the method in [public library and your own quizzes](/learn/public-and-private). Column A the Hungarian you really say, column B the German chunk, column C a note such as *Sie, not du*. Twenty of those will do more than two hundred isolated nouns.`,
-    de: `Einen ungarischen Satz Wort für Wort zu übersetzen ergibt Deutsch, das der Hörer reparieren muss. *Én akarok egy kávét* wird nicht zu *Ich will einen Kaffee*, indem man die Wörter aufreiht; es wird dieser Satz, weil du den Brocken *Ich möchte einen Kaffee* schon besitzt und weißt, dass *möchte* die ausreichend höfliche Form ist. Das [Phrasen-Quiz](/quizzes/phrases) ist ein Vorrat solcher Brocken. Diese Lektion sagt, wie du sie wachsen lässt, statt Übersetzungen zu sammeln.
-
-## Du und Sie sind verschiedene Sätze
-
-Speichere beide, oder speichere die Form, die du wirklich sagen wirst, aber misch sie nicht in einem Brocken.
-
-- Informell: *Wie geht's? Hast du Zeit? Kannst du mir helfen?*
-- Höflich: *Wie geht es Ihnen? Haben Sie Zeit? Können Sie mir helfen?*
-
-*Sie* nimmt dieselbe Verbform wie *sie* (sie, Plural): *Haben Sie*, *Können Sie*. Der Großbuchstabe leistet die Höflichkeit. Wenn das Ungarische im Quiz klar höflich ist (*Ön*), gehört das deutsche *Sie* zur Antwort, es ist kein Schmuck.
-
-## Brocken, die die Wortstellung schon einhalten
-
-Nimm diese als ganze Gegenstände. Die Grammatik steht bei der [Wortstellung](/learn/german-word-order); du baust sie nicht jeden Morgen neu.
-
-- *Ich hätte gern einen Kaffee.* (der Konjunktiv von haben, die gewöhnliche Art zu bestellen)
+- *Ich hätte gern einen Kaffee.* (der Konjunktiv von haben, die normale Art zu bestellen)
 - *Was kostet das?*
 - *Ich suche den Bahnhof.*
 - *Können Sie das bitte wiederholen?*
@@ -83,38 +62,21 @@ Nimm diese als ganze Gegenstände. Die Grammatik steht bei der [Wortstellung](/l
 - *Ich bin damit einverstanden.*
 - *Das hängt davon ab.*
 
-Wenn ein Brocken sitzt, tausch ein Nomen. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* Verb und Artikelmuster bleiben. Das ist neue Rede, keine neue Regel.
+Wenn ein Beispielsatz sicher richtig ist, tausch nur ein Nomen aus. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* Verb und Artikelmuster bleiben.
 
-## Was du nicht Stück für Stück übersetzt
+## So benutzt du das Quiz
 
-Ein paar alltägliche ungarische Sätze haben nicht dieselbe Stückzahl auf Deutsch.
+Wenn du Quizze wie die in der öffentlichen Bibliothek willst, die auch ohne Google-Anmeldung offen sind, aber mit deinem eigenen Wortschatz, melde dich zuerst mit deinem Google-Konto an. Danach kannst du Fragen, richtige Antworten und Beispielsätze aus einer großen Excel-Tabelle importieren. Wenn du nicht genau weißt, was wohin kommt, geh auf [Daten importieren](/import) und lade die Beispieltabelle herunter. Dort steht, welche Spalte was ist. Nach dem Hochladen mischt der Quiz-Generator die Antworten: drei falsche und eine richtige.`,
+    hu: `## A du és a Sie
 
-- *Hány óra?* ist *Wie spät ist es?* oder *Wie viel Uhr ist es?*, nicht ein Wort für *óra*.
-- *Jó étvágyat* ist *Guten Appetit.*
-- *Tessék* als „bitte schön“ oder „wie bitte“ musst du wählen: *Bitte schön*, wenn du etwas reichst, *Wie bitte?*, wenn du nicht gehört hast.
-- *Szívesen* nach einem Dank ist *Gern geschehen* oder *Bitte*. *Gern* allein antwortet auf „tun Sie das gern“, und das ist eine andere Frage.
-
-## Das Quiz benutzen
-
-Lies das Deutsche laut, bevor du tippst. Die vier Antworten prüfen das Wiedererkennen; deine Stimme prüft, ob der Brocken dir gehört. Wenn du ihn nur wiedererkennst, sag ihn nach der Antwort zweimal.
-
-Wenn du einen verfehlst, schreib die ganze Zeile ab, nicht das einzelne Wort, das anders war. *Können Sie das bitte wiederholen?* fällt auseinander, wenn du nur *wiederholen* behältst.
-
-Eine private Liste von Brocken aus deinem eigenen Leben — die Bäckerei, die du wirklich benutzt, der Satz, den du bei der Arbeit brauchst — geht nach der Methode in [öffentliche Bibliothek und eigene Quizze](/learn/public-and-private). Spalte A das Ungarische, das du wirklich sagst, Spalte B der deutsche Brocken, Spalte C ein Hinweis wie *Sie, nicht du*. Zwanzig davon leisten mehr als zweihundert einzelne Nomen.`,
-    hu: `Egy magyar mondat szóról szóra fordítása olyan németet ad, amelyet a hallgatónak ki kell javítania. Az *Én akarok egy kávét* nem attól lesz *Ich will einen Kaffee*, hogy egymás mellé teszed a szavakat; attól lesz az a mondat, hogy a *Ich möchte einen Kaffee* darab már a tiéd, és tudod, hogy a *möchte* az elég udvarias alak. A [kifejezéskvíz](/quizzes/phrases) ezeknek a daraboknak a készlete. Ez a lecke arról szól, hogyan növeszd őket, ahelyett hogy fordításokat gyűjtenél.
-
-## A du és a Sie különböző mondatok
-
-Tárold mindkettőt, vagy tárold azt, amelyet tényleg mondani fogsz, de ne keverd őket egy darabban.
+Jegyezd meg mindkettőt, sosem tudhatod, mikor kell magázóra váltanod.
 
 - Tegezés: *Wie geht's? Hast du Zeit? Kannst du mir helfen?*
 - Magázás: *Wie geht es Ihnen? Haben Sie Zeit? Können Sie mir helfen?*
 
-A *Sie* ugyanazt az igealakot kapja, mint a *sie* (ők): *Haben Sie*, *Können Sie*. A nagybetű végzi az udvariasságot. Ha a kvízben a magyar egyértelműen magáz (*Ön*), a német *Sie* a válasz része, nem dísz.
+A *Sie* ugyanazt az igealakot kapja, mint a *sie* (ők): *Haben Sie*, *Können Sie*. A nagybetű „végzi” az udvariasságot.
 
-## Darabok, amelyek már betartják a szórendet
-
-Ezeket egész tárgyként vedd. A nyelvtan a [szórend](/learn/german-word-order) leckében van; nem építed újra minden reggel.
+## Példamondatok mankóként
 
 - *Ich hätte gern einen Kaffee.* (a haben feltételes módja, a rendelés hétköznapi módja)
 - *Was kostet das?*
@@ -127,23 +89,10 @@ Ezeket egész tárgyként vedd. A nyelvtan a [szórend](/learn/german-word-order
 - *Ich bin damit einverstanden.*
 - *Das hängt davon ab.*
 
-Ha egy darab biztos, cserélj ki egy főnevet. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* Az ige és a névelőminta marad. Ez új beszéd, nem új szabály.
-
-## Amit ne fordíts darabonként
-
-Néhány hétköznapi magyar mondatnak nincs ugyanannyi darabja németül.
-
-- A *Hány óra?* az *Wie spät ist es?* vagy az *Wie viel Uhr ist es?*, nem egy szó az *óra* helyett.
-- A *Jó étvágyat* a *Guten Appetit.*
-- A *Tessék* mint „parancsoljon” vagy „tessék?” között választani kell: *Bitte schön*, amikor átadsz valamit, *Wie bitte?*, amikor nem hallottad.
-- A *Szívesen* egy köszönöm után *Gern geschehen* vagy *Bitte*. A *Gern* önmagában arra válaszol, hogy „szívesen csinálja-e”, és az másik kérdés.
+Ha egy példamondatod biztosan helyes, csak cserélj ki egy főnevet. *Ich hätte gern einen Tee. Ich hätte gern die Rechnung. Ich suche die Apotheke. Ich suche ein Hotel.* Az ige és a névelőminta marad.
 
 ## A kvíz használata
 
-Olvasd hangosan a németet, mielőtt koppintasz. A négy válasz a felismerést vizsgálja; a hangod azt, hogy a darab a tiéd-e. Ha csak felismered, a válasz után mondd ki kétszer.
-
-Ha egyet elhibázol, a teljes sort másold le, ne azt az egy szót, amely eltért. A *Können Sie das bitte wiederholen?* szétesik, ha csak a *wiederholen* marad meg.
-
-A saját életedből származó darabok — a pékség, ahová tényleg jársz, a mondat, amely a munkádhoz kell — privát listán tarthatók, a [nyilvános könyvtár és a saját kvízek](/learn/public-and-private) módszerével. Az A oszlop a magyar, amelyet tényleg mondasz, a B oszlop a német darab, a C oszlop egy megjegyzés, például *Sie, nem du*. Húsz ilyen többet ér, mint kétszáz különálló főnév.`,
+Ha a nyilvános – Google-belépés nélkül is elérhető – könyvtárban szereplő kvízekhez hasonlót szeretnél készíteni saját szókincseddel, először lépj be a Google fiókba. Utána egy nagy Excel táblában importálhatod a kérdéseket, helyes válaszokat és a példamondatokat. Ha nem tudod pontosan, mit és hogy kell kitölteni és feltölteni, menj az Adatok importálása felületre és töltsd le a példa Excel táblát. Ott példával illusztráltam, melyik oszlopba mit kell írnod, majd feltöltés után a kvíz-generátor összekeverni a válaszokat (3 helytelen és 1 helyes lesz).`,
   },
 } as const;

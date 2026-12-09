@@ -50,13 +50,13 @@ Some verbs ask for both. *Ich gebe der Frau das Buch.* The book (what you give) 
 
 ## The preposition picks the case
 
-A Hungarian ear does not hear which case *für* or *mit* wants. This one you simply have to memorise. **Accusative: durch, für, gegen, ohne, um.** **Dative: aus, außer, bei, mit, nach, seit, von, zu.** There are two-way prepositions as well (an, auf, in, …), so it is even easier to get lost in the thick of German grammar.
+A Hungarian ear does not hear which case *für* or *mit* wants. This one you simply have to memorise. **Accusative: durch, für, gegen, ohne, um.** **Dative: aus, außer, bei, mit, nach, seit, von, zu.** There are two-way prepositions as well (an, auf, in, …), so it is even easier to get lost in the thick of German grammar. In the public library I have gathered more prepositions and the case each one takes. Practise them there, and star the ones you miss. Many of them come with an example sentence. Over time that helps: you learn the word inside a sentence, not floating on its own.
 
-## A check that fits Hungarian
+## Questions that help you check
 
 Ask the Hungarian question. Who is doing it? Nominativ. What, with -t? Akkusativ. To whom, with -nak? Dativ. Whose? Genitiv. Then change the article, not the noun.
 
-Practise the switch on the [cases page](/grammar/cases), and mix the articles in the [articles quiz](/quizzes/articles). One sentence worth writing out by hand: *Der Lehrer gibt dem Schüler den Stift.* Three masculine nouns, three different articles, one clear picture.`,
+One sentence worth remembering: *Der Lehrer gibt dem Schüler den Stift.* Three masculine nouns, three different articles.`,
     de: `Im Ungarischen bekommt der Hund in *Látom a kutyát* ein -t. In *Adok a kutyának* ein -nak. Im gewöhnlichen deutschen Satz landen diese Endungen nicht am Nomen. Deutsch verändert den Artikel, manchmal auch das Adjektiv.
 
 ## Wofür die Fälle da sind
@@ -94,13 +94,13 @@ Manche Verben verlangen beides. *Ich gebe der Frau das Buch.* Das Buch (was du g
 
 ## Die Präposition wählt den Fall
 
-Mit ungarischem Ohr hört man nicht, welchen Fall *für* oder *mit* will. Das muss man leider einfach auswendig lernen. **Akkusativ: durch, für, gegen, ohne, um.** **Dativ: aus, außer, bei, mit, nach, seit, von, zu.** Wechselpräpositionen (an, auf, in und so weiter) gibt es auch noch, damit man sich im Dickicht der deutschen Grammatik noch leichter verläuft.
+Mit ungarischem Ohr hört man nicht, welchen Fall *für* oder *mit* will. Das muss man leider einfach auswendig lernen. **Akkusativ: durch, für, gegen, ohne, um.** **Dativ: aus, außer, bei, mit, nach, seit, von, zu.** Wechselpräpositionen (an, auf, in und so weiter) gibt es auch noch, damit man sich im Dickicht der deutschen Grammatik noch leichter verläuft. In der öffentlichen Bibliothek habe ich weitere Präpositionen und ihren Fall gesammelt. Übe dort, und markiere mit einem Stern, wo du danebenliegst. Bei vielen steht auch ein Beispielsatz. Auf Dauer hilft das: du lernst das Wort im Satz, nicht allein im leeren Raum.
 
-## Eine Probe, die zum Ungarischen passt
+## Kontrollfragen, die helfen
 
 Stell die ungarische Frage. Wer macht es? Nominativ. Was, mit -t? Akkusativ. Wem, mit -nak? Dativ. Wessen? Genitiv. Dann änderst du den Artikel, nicht das Nomen.
 
-Den Wechsel übst du auf der [Kasusseite](/grammar/cases), die Artikel mischst du im [Artikel-Quiz](/quizzes/articles). Ein Satz zum Abschreiben: *Der Lehrer gibt dem Schüler den Stift.* Drei maskuline Nomen, drei verschiedene Artikel, ein klares Bild.`,
+Ein Satz, den du dir merken solltest: *Der Lehrer gibt dem Schüler den Stift.* Drei maskuline Nomen, drei verschiedene Artikel.`,
     hu: `Magyar nyelvben A *Látom a kutyát* mondatban a kutya -t ragot kap. Az *Adok a kutyának* mondatban -nak ragot. A német a hétköznapi mondatban nem ezeket a ragokat teszi a főnévre. A névelőt változtatja, néha pedig a melléknevet.
 
 ## Mire használják a különböző eseteket?
@@ -138,12 +138,12 @@ Van ige, amely mindkettőt kéri/vonzza. *Ich gebe der Frau das Buch.* A könyv 
 
 ## A prepozíció választ esetet
 
-A *für* vagy a *mit* esetét nem „halljuk” magyar füllel, mely esetet kellene használni. Sajnos itt egész egyszerűen be kell magolni.  **Akkuzatív: durch, für, gegen, ohne, um.** **Datív: aus, außer, bei, mit, nach, seit, von, zu. A két esetű prepozíciók (an, auf, in, …)** is akadnak, hogy még könnyebb legyen elveszni a német nyelvtan sűrűjében.
+A *für* vagy a *mit* esetét nem „halljuk” magyar füllel, mely esetet kellene használni. Sajnos itt egész egyszerűen be kell magolni.  **Akkuzatív: durch, für, gegen, ohne, um.** **Datív: aus, außer, bei, mit, nach, seit, von, zu. A két esetű prepozíciók (an, auf, in, …)** is akadnak, hogy még könnyebb legyen elveszni a német nyelvtan sűrűjében. A nyilvános könyvtárban összeszedtem több prepozíciót és azok eseteit, ott bátran gyakorolhatod és csillaggal jelölheted, ahol hibáztál. Soknál példamondatot is találsz – ez hosszútávon segíthet, hogy kontextusban, mondatban tanulj szavakat, kifejezéseket és ne önállóan, a semmiben „tengődjön” a fejedben.
 
-## Ellenőrzés, ami illik a magyarhoz
+## Ellenőrzőkérdések, amik segíthetnek
 
 Tedd fel a magyar kérdést. Ki csinálja? Nominativ. Mit, -t raggal? Akkusativ. Kinek, -nak raggal? Dativ. Kié? Genitiv. Aztán a névelőt változtasd, ne a főnevet.
 
-A váltást a [esetek oldalán](/grammar/cases) gyakorold, a névelőket a [névelőkvízben](/quizzes/articles) keverd. Egy mondat, amit érdemes kézzel leírni: *Der Lehrer gibt dem Schüler den Stift.* Három hímnemű főnév, három különböző névelő, egy tiszta kép.`,
+Egy mondat, amit érdemes megjegyezni: *Der Lehrer gibt dem Schüler den Stift.* Három hímnemű főnév, három különböző névelő.`,
   },
 } as const;

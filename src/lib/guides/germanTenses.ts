@@ -3,119 +3,119 @@ export const germanTensesGuide = {
   published: '2026-12-02',
   minutes: 8,
   title: {
-    en: 'German past tenses: Perfekt for speech, Präteritum for war, hatte and writing',
-    de: 'Vergangenheit: Perfekt im Gespräch, Präteritum für war, hatte und Schrift',
-    hu: 'Német múlt: Perfekt beszédben, Präteritum a war, hatte és az írás számára',
+    en: 'The German past: Perfekt in speech, Präteritum for war and hatte',
+    de: 'Deutsche Vergangenheit: Perfekt in der gesprochenen Sprache, Präteritum für war und hatte',
+    hu: 'Német múlt: Perfekt beszédben, Präteritum a war, hatte',
   },
   description: {
-    en: 'Spoken German tells finished stories in the Perfekt. The simple past is for war, hatte, the modals, and written narrative. This lesson shows haben or sein, the participle, and which tense to choose.',
-    de: 'Gesprochenes Deutsch erzählt abgeschlossene Geschichten im Perfekt. Das Präteritum ist für war, hatte, die Modalverben und geschriebene Erzählung. Diese Lektion zeigt haben oder sein, das Partizip und die Wahl der Zeit.',
-    hu: 'A beszélt német a lezárt történetet Perfektben mondja. Az egyszerű múlt a war, a hatte, a módbeli segédigék és az írott elbeszélés ideje. A lecke megmutatja a haben vagy sein választást, a melléknévi igenevet, és hogy melyik időt válaszd.',
+    en: 'Spoken German puts a story or an event that is already over in the past into the Perfekt. In writing it more often uses the simple past: war, hatte, and the modal verbs. Here you can go over when to use haben and sein, the past participle, and which tense to choose.',
+    de: 'Gesprochenes Deutsch setzt eine Geschichte oder ein Ereignis, das in der Vergangenheit schon abgeschlossen ist, ins Perfekt. In der Schrift nimmt es öfter die einfache Vergangenheit: war, hatte, und die Modalverben. Hier kannst du nachsehen, wann haben und sein stehen, wie das Partizip aussieht, und welche Zeit du wählst.',
+    hu: 'A beszélt német a múltban lezárul) történetet/eseményt Perfektben mondja. Írásban többször használja az egyszerű múltat: war, hatte, a módbeli segédigék esetén. Itt átnézheted a haben és a sein eseteit, a melléknévi igenevet, és hogy melyik időt válaszd.',
   },
   body: {
-    en: `Hungarian uses one past for *olvastam* and does not make you pick an auxiliary. German makes you pick. For almost every spoken sentence about a finished action, pick the **Perfekt**. For *war*, *hatte*, the modal verbs, and for a written story, pick the **Präteritum**. The present, **Präsens**, also covers the near future: *Ich fahre morgen nach Wien* is normal. You do not need *werden* for that.
+    en: `Hungarian gets by with one past tense for something that happened in the past and may already be finished. *Olvastam*. German is more complicated, and it distinguishes kinds of past: something that happened once and will not happen again (*als ich ein Kind war*, when I was a child), or something that was going on in the past. You can hardly go wrong with **Perfekt**. For *war*, *hatte*, the modal verbs, and a written story, German uses the **Präteritum**. The present, the **Präsens**, can also cover the near future: *Ich fahre morgen nach Wien* is natural.
 
-## Perfekt: haben or sein, plus the participle
+## Perfekt: haben or sein, plus the past participle
 
-The pattern is auxiliary + participle at the end.
+The pattern is auxiliary plus participle at the end of the sentence.
 
 *Ich habe ein Brot gekauft.*
 *Wir sind nach Hause gegangen.*
 
-**haben** is the default. **sein** is for:
+**haben** is the default. You need **sein** when:
 
-- motion from one place to another: *gehen, fahren, fliegen, kommen, laufen*
-- a change of state: *einschlafen, aufwachen, sterben, werden, wachsen*
-- *sein, bleiben, passieren, geschehen*
+- the movement takes you from one place to another: *gehen, fahren, fliegen, kommen, laufen*
+- a state changes: *einschlafen, aufwachen, sterben, werden, wachsen*
+- and for *sein, bleiben, passieren, geschehen*
 
-*Ich habe getanzt* uses haben, because nobody changed place or state as the point of the verb. *Ich bin zur Party gefahren* uses sein, because the driving changed place. *Ich bin um acht eingeschlafen* uses sein, because the state changed.
+*Ich habe getanzt* takes haben. It is an exception, because there is movement and an action, but the point of the verb is not a change of place or state. *Ich bin zur Party gefahren* takes sein, because the journey changes place. *Ich bin um acht eingeschlafen* takes **sein**, because the state changes.
 
-## The participle
+## The past participle
 
 | verb | participle | why |
 | --- | --- | --- |
 | machen | gemacht | ge- + stem + t |
-| arbeiten | gearbeitet | stem in -t needs -et |
-| lesen | gelesen | strong verb, ending -en, vowel often changes |
-| kaufen | gekauft | weak, even if the vowel looks “strong” |
-| bezahlen | bezahlt | inseparable prefix, no ge- |
-| aufmachen | aufgemacht | ge- sits between prefix and stem |
-| studieren | studiert | -ieren has no ge- |
+| arbeiten | gearbeitet | a stem ending in -t needs -et |
+| lesen | gelesen | a strong verb, ending in -en, and the vowel often changes |
+| kaufen | gekauft | weak, even if the vowel looks "strong" |
+| bezahlen | bezahlt | an inseparable prefix, no ge- |
+| aufmachen | aufgemacht | ge- sits between the prefix and the stem |
+| studieren | studiert | -ieren does not take ge- |
 
-Separable prefixes keep their place around ge-: *ankommen → angekommen*, *aufstehen → aufgestanden*. Inseparable prefixes (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) block ge- entirely: *verstehen → verstanden*, *erzählen → erzählt*.
+A separable prefix stays around the ge-: *ankommen → angekommen*, *aufstehen → aufgestanden*. The inseparable prefixes (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) push ge- out completely: *verstehen → verstanden*, *erzählen → erzählt*.
 
 ## Präteritum: the forms you actually say
 
-In conversation you still say these in the simple past, not in the Perfekt:
+In conversation these stay in the simple past. They do not go into the Perfekt:
 
 - *sein*: ich war, du warst, er war, wir waren
 - *haben*: ich hatte, du hattest, er hatte, wir hatten
-- modals: *konnte, musste, wollte, sollte, durfte, mochte*
+- modal verbs: *konnte, musste, wollte, sollte, durfte, mochte*
 
-*Ich war gestern krank* sounds ordinary. *Ich bin gestern krank gewesen* is possible and a bit heavier. *Ich hatte keine Zeit* is the normal sentence.
+*Ich war gestern krank* is everyday German. *Ich bin gestern krank gewesen* is possible, but it is not only more complicated. It also points to a more serious illness. *Ich hatte keine Zeit* is a completely ordinary statement.
 
-Other verbs in the Präteritum (*ich kaufte, ich ging, es regnete*) are what you read in stories and news. You should recognise them. You do not have to tell your day in that tense.
+The Präteritum of the other verbs (*ich kaufte, ich ging, es regnete*) is what you often read in articles and books. You do not have to tell the story of your day in that tense.
 
-## Which tense, in one decision
+## Which tense should you use?
 
-1. Is it *sein*, *haben*, or a modal, in ordinary speech? Präteritum.
-2. Are you writing a narrative or reading a novel? Expect Präteritum.
+1. *sein*, *haben*, or a modal, in everyday speech? Präteritum.
+2. Are you writing a narrative, or reading a novel? Präteritum.
 3. Everything else you say about the past: Perfekt.
 
-The [tenses page](/grammar/tenses) keeps this explanation with the public grammar notes. Conjugation of the present, and separable verbs, are in the [verbs lesson](/learn/german-verbs). A line to say out loud until it is automatic: *Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.* Three pasts, three correct choices.`,
-    de: `Ungarisch benutzt eine Vergangenheit für *olvastam* und verlangt kein Hilfsverb. Deutsch verlangt die Wahl. Für fast jeden gesprochenen Satz über eine abgeschlossene Handlung nimmst du das **Perfekt**. Für *war*, *hatte*, die Modalverben und eine geschriebene Geschichte nimmst du das **Präteritum**. Das **Präsens** deckt auch die nahe Zukunft ab: *Ich fahre morgen nach Wien* ist normal. Dafür brauchst du kein *werden*.
+Look through the verb quizzes in the public library. In many places the past is given too. It is worth practising full example sentences here as well. Later they work as a prop. For example: *Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.*`,
+    de: `Ungarisch kommt mit einer Vergangenheit aus, wenn etwas in der Vergangenheit passiert ist und vielleicht schon abgeschlossen ist. *Olvastam*. Deutsch ist komplizierter und unterscheidet Vergangenheiten: etwas ist einmal passiert und wird nie wieder passieren (*als ich ein Kind war*), oder etwas war in der Vergangenheit im Gang. Mit dem **Perfekt** kann man kaum danebenliegen. Für *war*, *hatte*, die Modalverben und eine geschriebene Geschichte nimmt Deutsch das **Präteritum**. Das Präsens deckt auch die nahe Zukunft ab: *Ich fahre morgen nach Wien* ist natürlich.
 
-## Perfekt: haben oder sein, plus Partizip
+## Perfekt: haben oder sein, plus das Partizip
 
-Das Muster ist Hilfsverb + Partizip am Ende.
+Das Muster ist Hilfsverb plus Partizip am Satzende.
 
 *Ich habe ein Brot gekauft.*
 *Wir sind nach Hause gegangen.*
 
-**haben** ist der Normalfall. **sein** steht bei:
+**haben** ist der Normalfall. **sein** brauchst du, wenn:
 
-- Bewegung von einem Ort zum anderen: *gehen, fahren, fliegen, kommen, laufen*
-- Zustandswechsel: *einschlafen, aufwachen, sterben, werden, wachsen*
-- *sein, bleiben, passieren, geschehen*
+- die Bewegung von einem Ort zum anderen führt: *gehen, fahren, fliegen, kommen, laufen*
+- ein Zustand wechselt: *einschlafen, aufwachen, sterben, werden, wachsen*
+- und bei *sein, bleiben, passieren, geschehen*
 
-*Ich habe getanzt* nimmt haben, weil niemand den Ort oder den Zustand als Kern des Verbs wechselt. *Ich bin zur Party gefahren* nimmt sein, weil das Fahren den Ort wechselt. *Ich bin um acht eingeschlafen* nimmt sein, weil der Zustand wechselt.
+*Ich habe getanzt* geht mit haben. Das ist eine Ausnahme, denn da ist Bewegung und eine Handlung, aber der Kern des Verbs ist kein Orts- oder Zustandswechsel. *Ich bin zur Party gefahren* geht mit sein, weil die Fahrt den Ort wechselt. *Ich bin um acht eingeschlafen* geht mit **sein**, weil der Zustand wechselt.
 
 ## Das Partizip
 
 | Verb | Partizip | warum |
 | --- | --- | --- |
 | machen | gemacht | ge- + Stamm + t |
-| arbeiten | gearbeitet | Stamm auf -t braucht -et |
+| arbeiten | gearbeitet | ein Stamm auf -t braucht -et |
 | lesen | gelesen | starkes Verb, Endung -en, der Vokal wechselt oft |
 | kaufen | gekauft | schwach, auch wenn der Vokal „stark“ aussieht |
 | bezahlen | bezahlt | untrennbare Vorsilbe, kein ge- |
-| aufmachen | aufgemacht | ge- steht zwischen Vorsilbe und Stamm |
-| studieren | studiert | -ieren hat kein ge- |
+| aufmachen | aufgemacht | ge- sitzt zwischen Vorsilbe und Stamm |
+| studieren | studiert | -ieren bekommt kein ge- |
 
-Trennbare Vorsilben bleiben um das ge- herum: *ankommen → angekommen*, *aufstehen → aufgestanden*. Untrennbare Vorsilben (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) blockieren ge- ganz: *verstehen → verstanden*, *erzählen → erzählt*.
+Die trennbare Vorsilbe bleibt um das ge- herum: *ankommen → angekommen*, *aufstehen → aufgestanden*. Die untrennbaren Vorsilben (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) verdrängen das ge- ganz: *verstehen → verstanden*, *erzählen → erzählt*.
 
 ## Präteritum: die Formen, die du wirklich sagst
 
-Im Gespräch bleiben diese Verben im Präteritum, nicht im Perfekt:
+Im Gespräch bleiben diese im Präteritum. Sie gehen nicht ins Perfekt:
 
 - *sein*: ich war, du warst, er war, wir waren
 - *haben*: ich hatte, du hattest, er hatte, wir hatten
 - Modalverben: *konnte, musste, wollte, sollte, durfte, mochte*
 
-*Ich war gestern krank* klingt gewöhnlich. *Ich bin gestern krank gewesen* ist möglich und etwas schwerer. *Ich hatte keine Zeit* ist der normale Satz.
+*Ich war gestern krank* ist Alltag. *Ich bin gestern krank gewesen* geht, ist aber nicht nur umständlicher. Es deutet auch auf eine stärkere Krankheit. *Ich hatte keine Zeit* ist ein ganz gewöhnlicher Aussagesatz.
 
-Andere Verben im Präteritum (*ich kaufte, ich ging, es regnete*) liest du in Geschichten und Nachrichten. Du solltest sie erkennen. Deinen Tag musst du in dieser Zeit nicht erzählen.
+Das Präteritum der anderen Verben (*ich kaufte, ich ging, es regnete*) ist das, was du oft in Artikeln und Büchern liest. Deinen Tag musst du in dieser Zeit nicht erzählen.
 
-## Welche Zeit, in einer Entscheidung
+## Welche Zeit nimmst du?
 
-1. Ist es *sein*, *haben* oder ein Modalverb, in gewöhnlicher Rede? Präteritum.
-2. Schreibst du eine Erzählung oder liest du einen Roman? Erwarte Präteritum.
+1. *sein*, *haben* oder ein Modalverb, im Alltag? Präteritum.
+2. Schreibst du eine Erzählung oder liest du einen Roman? Präteritum.
 3. Alles andere, was du über die Vergangenheit sagst: Perfekt.
 
-Die [Zeitenseite](/grammar/tenses) hält diese Erklärung neben den öffentlichen Grammatiknotizen. Präsens und trennbare Verben stehen in der [Verben-Lektion](/learn/german-verbs). Ein Satz zum lauten Sprechen, bis er automatisch ist: *Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.* Drei Vergangenheiten, drei richtige Entscheidungen.`,
-    hu: `A magyar egy múlttal oldja meg, hogy *olvastam*, és nem kér segédigét. A német választást kér. Szinte minden kimondott, lezárt cselekvésnél a **Perfekt** a jó. A *war*, a *hatte*, a módbeli segédigék és az írott történet a **Präteritum**. A jelen, a **Präsens**, a közeli jövőt is lefedi: az *Ich fahre morgen nach Wien* természetes. Ehhez nem kell a *werden*.
+Sieh dir in der öffentlichen Bibliothek die Verb-Quizze an. An vielen Stellen steht auch die Vergangenheit. Es lohnt sich, auch hier ganze Beispielsätze zu üben. Später sind sie eine Stütze. Zum Beispiel: *Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.*`,
+    hu: `A magyar nyelv egyféle múltidővel „megoldja”, hogy kifejezze, hogy egy cselekmény a múltban történt és/vagymár lezárult. *Olvastam*. A német nyelv viszont sajnos ennél bonyolultabb és különbséget tesz a múlt idők között (egyszer történt és soha többé nem fog megtörténni – als ich ein Kind war (amikor gyerek voltam) – vagy „folyamatosan történt valami a múltban”. Hibázni szinte nem lehet a **Perfekt** alakkal, a *war*, a *hatte*, a módbeli segédigék és az írott történet esetén a **Präteritumot használja**. **A jelen, a Präsens, a közeli jövőt is lefedhetii: az Ich fahre morgen nach Wien természetes. **
 
-## Perfekt: haben vagy sein, plusz a melléknévi igenév
+## Perfekt: haben vagy sein, + a melléknévi igenév
 
 A minta: segédige + igenév a mondat végén.
 
@@ -128,7 +128,7 @@ A **haben** az alap. A **sein** akkor kell, ha:
 - állapot változik: *einschlafen, aufwachen, sterben, werden, wachsen*
 - *sein, bleiben, passieren, geschehen*
 
-Az *Ich habe getanzt* haben, mert az ige lényege nem hely- vagy állapotváltozás. Az *Ich bin zur Party gefahren* sein, mert az utazás helyet vált. Az *Ich bin um acht eingeschlafen* sein, mert az állapot változik.
+Az *Ich ***habe*** getanzt* haben (ez kivétel, hiszen „mozgás, cselekményes igen”), de az ige lényege nem hely- vagy állapotváltozás. Az *Ich ***bin*** zur Party gefahren* - sein, mert az utazás helyet vált. Az *Ich ***bin*** um acht eingeschlafen*- **sein**, mert az állapot változik.
 
 ## A melléknévi igenév
 
@@ -142,7 +142,7 @@ Az *Ich habe getanzt* haben, mert az ige lényege nem hely- vagy állapotváltoz
 | aufmachen | aufgemacht | a ge- az igekötő és a tő között ül |
 | studieren | studiert | az -ieren nem kap ge- előtagot |
 
-Az elváló igekötő a ge- körül marad: *ankommen → angekommen*, *aufstehen → aufgestanden*. Az elválaszthatatlan igekötők (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) teljesen kitiltják a ge- előtagot: *verstehen → verstanden*, *erzählen → erzählt*.
+Az elváló igekötő a ge- körül marad: *ankommen → angekommen*, *aufstehen → aufgestanden*. Az elválaszthatatlan igekötők (*be-, emp-, ent-, er-, ge-, miss-, ver-, zer-*) teljesen kiszorítják a ge- előtagot: *verstehen → verstanden*, *erzählen → erzählt*.
 
 ## Präteritum: az alakok, amelyeket tényleg kimondasz
 
@@ -152,16 +152,16 @@ Beszélgetésben ezek egyszerű múltban maradnak, nem Perfektben:
 - *haben*: ich hatte, du hattest, er hatte, wir hatten
 - módbeli segédigék: *konnte, musste, wollte, sollte, durfte, mochte*
 
-Az *Ich war gestern krank* hétköznapi. Az *Ich bin gestern krank gewesen* lehetséges, és egy kicsit súlyosabb. Az *Ich hatte keine Zeit* a normális mondat.
+Az **Ich war gestern krank** hétköznapi. Az *Ich bin gestern krank gewesen* használható, de nemcsak bonyolultabb, de erősebb betegségre is utal. Az *Ich hatte keine Zeit* teljesen hétköznapi, egyszerű kijelentő mondat.
 
-A többi ige Präterituma (*ich kaufte, ich ging, es regnete*) az, amit történetben és hírekben olvasol. Fel kell ismerned. A napodat nem kell ebben az időben elmesélned.
+A többi ige Präterituma (*ich kaufte, ich ging, es regnete*) azok, amiket gyakran cikkekben, könyvekben olvashatsz – de nem kell ebben az esetben elmesélned egy napodat.
 
-## Melyik idő, egy döntésben
+## Melyik időt kell használni?
 
 1. *sein*, *haben* vagy módbeli segédige, hétköznapi beszédben? Präteritum.
-2. Elbeszélést írsz vagy regényt olvasol? Präteritumot várj.
+2. Elbeszélést írsz vagy regényt olvasol? Präteritum.
 3. Minden más, amit a múltról mondasz: Perfekt.
 
-Az [igeidők oldala](/grammar/tenses) ezt a magyarázatot tartja a nyilvános nyelvtanjegyzetek mellett. A jelen ragozása és az elváló igék a [igékről szóló leckében](/learn/german-verbs) vannak. Egy mondat, amit érdemes hangosan mondani, amíg automatikus nem lesz: *Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.* Három múlt, három helyes választás.`,
+Nézd át a nyilvános könyvtárban az Igék kvízeket, sok helyen a múltidő is fel van tüntetve, érdemes itt is teljes példamondatokat begyakorolni, amik később mankóként szolgálhatnak. Például: **Gestern bin ich früh aufgestanden, habe Kaffee getrunken und war um acht schon im Büro.**`,
   },
 } as const;
